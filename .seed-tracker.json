@@ -104,8 +104,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator",
       "lastSolvedAt": "2026-12-19T13:08:13.238Z"
+    },
+    "Q0.148": {
+      "questionId": "Q0.148",
+      "title": "Descending Consecutive Sequence from Total Sum",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum",
+      "lastSolvedAt": "2026-12-23T15:35:53.710Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T13:08:13.238Z"
+  "lastSynced": "2026-12-23T15:35:53.710Z"
 }
