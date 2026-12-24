@@ -14,8 +14,8 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-24 | [Q0.148 - Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) |
 | 2026-12-23 | [Q0.152 - Average of Array Elements](./Problems/Level-1/General/Q0.152-average-of-array-elements) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.152-average-of-array-elements) |
-| 2026-12-23 | [Q0.148 - Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) |
 | 2026-12-19 | [Q0.48 - Simple Arithmetic Expression Evaluator](./Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator) |
 | 2026-12-19 | [Q0.29 - Sort Three Integers](./Problems/Level-1/General/Q0.29-sort-three-integers) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.29-sort-three-integers) |
 | 2026-12-19 | [Q0.44 - Valid Triangle by Three Sides](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) |
